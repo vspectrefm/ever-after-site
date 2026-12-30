@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Build a little life, meet wonderful neighbours, and find your happily ever after in the fictional world of Ever After Village.">
+<meta name="theme-color" content="#f8eadc">
+<title>Ever After Village | Official Game Site</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-side="happy">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="notice" data-copy="announcement">The Spring Festival Edition is here! A little more love for your little life.</div>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Ever After Village home"><img src="assets/favicon.png" alt=""><span>Ever After<br><strong>Village</strong></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu <span aria-hidden="true">☰</span></button>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="#home" data-copy="navHome">Home</a><a href="#features" data-copy="navFeatures">Your new life</a><a href="#residents" data-copy="navResidents">Residents</a><a href="#village" data-copy="navVillage">Explore</a><a href="#details" data-copy="navDetails">Game info</a>
+  </nav>
+  <a class="button play-link small" data-play href="#details">Play on OoC</a>
+  <button class="return-top" type="button" hidden>Return to the surface</button>
+</header>
+<main id="main">
+<section class="hero" id="home">
+  <div class="hero-art" aria-hidden="true"></div><div class="petals" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="badge" data-copy="heroBadge">The life you've been dreaming of</span>
+      <h1 class="game-logo"><span data-copy="logoTop">Ever After</span><strong data-copy="logoBottom">Village</strong></h1>
+      <div class="logo-ornament" aria-hidden="true">❀ <span>♥</span> ❀</div>
+      <p class="hero-lead" data-copy="heroLead">A little village. A lovely new life. A happily ever after all your own!</p>
+      <div class="hero-actions">
+        <button class="button cta" id="storeButton" type="button"><span data-copy="storeButton">Find your copy</span><span class="button-price" data-copy="price">$39.99 ESRP</span></button>
+        <a class="button secondary" href="#residents" data-copy="meetButton">Meet your neighbours</a>
+      </div>
+      <div class="platforms" aria-label="Fictional game platforms"><span data-copy="platform1">NinTech 64</span><span data-copy="platform2">PlaySphere X</span><span data-copy="platform3">SAGA DreamDeck</span><span data-copy="platform4">Physical edition</span></div>
+      <a class="hero-retail" href="#retailers" data-copy="heroRetail">In stores at Mall-Mart, Circuit Town, Toys 4 U &amp; GameStart. Rent at Blockblaster Video or Tinseltown Video.</a>
+    </div>
+    <div class="hero-ornament">
+      <img id="heroPip" src="assets/ornaments/pipheart.webp" alt="Pipheart, your guide">
+      <button class="pip-bubble" id="pipMessage" type="button" data-copy="pipGreeting">Pipheart says hi! ♥</button>
+    </div>
+  </div>
+  <div class="hero-wave" aria-hidden="true"></div>
+</section>
+
+<section class="mini-stats" aria-label="Game overview">
+  <div><small data-copy="r1">Release date</small><strong data-copy="release">18 May 2001</strong></div>
+  <div><small data-copy="r2">Genre</small><strong data-copy="genre">Cozy life simulation</strong></div>
+  <div><small data-copy="r3">Players</small><strong data-copy="players">1 player</strong></div>
+  <div class="rating"><div class="rating-icon" data-copy="ratingIcon">E</div><div><small data-copy="r4">Maturity rating</small><strong data-copy="rating">Everyone</strong></div></div>
+</section>
+
+<section class="section overview reveal" id="features">
+  <div class="section-heading"><span class="eyebrow" data-copy="featureEyebrow">A fresh start</span><h2 data-copy="featureTitle">Make a life you love.</h2><p data-copy="featureLead">Discover a world of little moments, familiar faces and big feelings. Every day has something special waiting for you.</p></div>
+  <div class="feature-row">
+    <article class="feature-card"><img id="scene1" src="assets/scenes/home.webp" alt="Village cottage interior" loading="lazy"><div class="feature-body"><span class="feature-icon" aria-hidden="true">⌂</span><h3 data-copy="feature1Title">Make yourself at home</h3><p data-copy="feature1Text">Settle into a charming cottage, decorate every corner and create the home of your dreams.</p></div></article>
+    <article class="feature-card middle"><img id="scene2" src="assets/scenes/picnic.webp" alt="A resident at a picnic" loading="lazy"><div class="feature-body"><span class="feature-icon" aria-hidden="true">♥</span><h3 data-copy="feature2Title">Find your favourite person</h3><p data-copy="feature2Text">Share gifts, go on special outings and fill your heart with little moments together.</p></div></article>
+    <article class="feature-card"><img id="scene3" src="assets/scenes/tutorial.webp" alt="Pipheart and the village map" loading="lazy"><div class="feature-body"><span class="feature-icon" aria-hidden="true">✿</span><h3 data-copy="feature3Title">A friend at every step</h3><p data-copy="feature3Text">Pipheart is always here to help you discover everything Ever After has to offer!</p></div></article>
+  </div>
+</section>
+
+<section class="section screenshot-section reveal" id="screenshots">
+ <div class="section-heading"><span class="eyebrow" data-copy="screensEyebrow">See it in action</span><h2 data-copy="screensTitle">A whole village inside your console!</h2><p data-copy="screensLead">Take a first look at Ever After Village, with exciting 3D graphics, charming encounters and delightful activities for everyone.</p></div>
+ <div class="screenshot-carousel" id="screenshotCarousel" role="region" aria-roledescription="carousel" aria-label="Ever After Village game screenshots">
+   <div class="screen-main">
+    <div class="screen-frame"><img id="retroScreen" src="assets/screenshots/hub.webp" alt="Retro low-poly town square game screenshot" loading="lazy"></div>
+    <div class="screen-caption"><button id="prevScreen" type="button" aria-label="Previous screenshot">‹</button><div class="screen-caption-copy" aria-live="polite"><strong id="retroCaption">Eye-popping 3D graphics!</strong><small id="retroCounter">01 / 10</small></div><button id="nextScreen" type="button" aria-label="Next screenshot">›</button></div>
+   </div>
+   <div class="screen-thumbnails" id="screenThumbs" aria-label="Choose a screenshot"></div>
+ </div>
+ <p class="screen-note" data-copy="screenNote">Screens from the original NinTech 64, PlaySphere X and SAGA DreamDeck editions.</p>
+ </section>
+ <div class="dividing-ornament" aria-hidden="true"><img src="assets/ornaments/garland.webp" alt=""></div>
+<section class="section cast-section reveal" id="residents">
+  <div class="section-heading"><span class="eyebrow" data-copy="castEyebrow">The heart of the village</span><h2 data-copy="castTitle">So many wonderful people!</h2><p data-copy="castLead">From adorable neighbours to your faithful guides, everyone's ready to make Ever After Village feel like home.</p></div>
+  <div class="cast-tabs" role="tablist" aria-label="Resident groups">
+    <button role="tab" aria-selected="true" data-group="featured" data-copy="tabFeatured">Featured residents</button><button role="tab" aria-selected="false" data-group="working" data-copy="tabWorking">Village residents</button><button role="tab" aria-selected="false" data-group="guides" data-copy="tabGuides">Your guides</button>
+  </div>
+  <div id="castGrid" class="cast-grid" role="tabpanel" aria-label="Residents"></div>
+  <noscript><p>Enable JavaScript to view the resident gallery and interactive website.</p></noscript>
+</section>
+
+<section class="village-section reveal" id="village">
+  <div class="section-heading"><span class="eyebrow" data-copy="villageEyebrow">So much to discover</span><h2 data-copy="villageTitle">Explore your new neighbourhood.</h2><p data-copy="villageLead">Every corner of Ever After Village is filled with little wonders. Choose a destination to take a closer look.</p></div>
+  <div class="location-card">
+    <div class="location-picture"><img id="locationImage" src="assets/locations/town_square.webp" alt="Town square"><div class="location-tag" data-copy="locationTag">Village guide</div></div>
+    <div class="location-caption"><div><span id="locationNumber" class="eyebrow">01 / 07</span><h3 id="locationTitle">Town square</h3><p id="locationDescription">The fountain is the village's favourite meeting place, perfect for a festival or a friendly chat.</p></div><div class="location-controls"><button id="prevLocation" aria-label="Previous location" type="button">‹</button><button id="nextLocation" aria-label="Next location" type="button">›</button></div></div>
+    <div class="location-list" id="locationList" aria-label="Choose a location"></div>
+  </div>
+</section>
+
+<section class="section update-section reveal" id="news">
+  <div class="update-card">
+    <img class="update-image" id="updateImage" src="assets/game_title_screen.webp" alt="Ever After Village title screen" loading="lazy">
+    <div class="update-copy"><span class="eyebrow" data-copy="updateEyebrow">Village bulletin · Spring Festival Edition</span><h2 data-copy="updateTitle">The Spring Festival is here!</h2><p data-copy="updateLead">A special revised edition for the village’s second season, with lovely new ways to spend your days.</p><ul><li data-copy="update1">Fresh seasonal flowers and garden decorations</li><li data-copy="update2">Special resident outings and festival activities</li><li data-copy="update3">Improved tutorial guidance for new arrivals</li></ul><p class="footnote" data-copy="updateEnd">Available in select shops for all supported systems.</p></div>
+  </div>
+</section>
+<section class="section info-section reveal" id="details">
+  <div class="section-heading"><span class="eyebrow" data-copy="detailsEyebrow">Product information</span><h2 data-copy="detailsTitle">Ready to begin your forever?</h2><p data-copy="detailsLead">A delightful, single-player cozy adventure you can enjoy at your own pace.</p></div>
+  <div class="info-layout">
+    <div class="product-art"><img id="productCover" src="assets/game_cover.webp" alt="Ever After Village fictional game cover" loading="lazy"><div class="product-caption" data-copy="productCaption">Standard Edition · Boxed release</div></div>
+    <div class="product-info">
+      <h3 data-copy="productName">Ever After Village</h3><p class="edition" data-copy="edition">Standard Edition · Cartridge / disc</p>
+      <dl class="spec-table">
+        <div><dt data-copy="developerLabel">Developer</dt><dd data-copy="developer">Heartleaf Interactive</dd></div>
+        <div><dt data-copy="publisherLabel">Publisher</dt><dd data-copy="publisher">Heartleaf Interactive</dd></div>
+        <div><dt>Release</dt><dd data-copy="release">18 May 2001</dd></div>
+        <div><dt>Version</dt><dd data-copy="version">1.4 · Spring Festival Edition</dd></div>
+        <div><dt>Platforms</dt><dd data-copy="systems">NinTech 64 · PlaySphere X · SAGA DreamDeck</dd></div>
+        <div><dt>Languages</dt><dd data-copy="languages">English · Japanese · French · German</dd></div>
+        <div><dt>Game modes</dt><dd data-copy="modes">Single-player, offline</dd></div><div><dt>Media</dt><dd data-copy="media">Cartridge · CD-ROM · DreamDisc</dd></div><div><dt>Save data</dt><dd data-copy="save">Cartridge SRAM / memory card</dd></div>
+        <div><dt>Price</dt><dd data-copy="price">$39.99 ESRP</dd></div>
+        <div><dt>Rating</dt><dd data-copy="rating">Everyone</dd></div>
+        <div><dt>Content</dt><dd data-copy="content">Mild cartoon themes, gentle romance</dd></div>
+      </dl>
+      <div class="retail-panel" id="retailers">
+        <span class="eyebrow" data-copy="retailEyebrow">Where to find it</span>
+        <h4 data-copy="retailTitle">Coming to a shop near you!</h4>
+        <div class="retail-subtitle" data-copy="purchaseRetail">Available to buy at</div>
+        <div class="retailer-grid">
+          <div class="retailer mall" data-copy="mall">Mall-Mart</div><div class="retailer circuit" data-copy="circuit">CIRCUIT TOWN</div>
+          <div class="retailer toys" role="img" aria-label="Toys 4 U"><span class="toy-wordmark" aria-hidden="true"><b>T</b><b>O</b><b>Y</b><b>S</b><b>4</b><b>U</b></span></div><div class="retailer game" role="img" aria-label="GameStart"><span class="game-wordmark" aria-hidden="true"><b>Game</b><b>Start</b></span></div>
+        </div>
+        <div class="retail-subtitle" data-copy="rentalRetail">Also available to rent at</div>
+        <div class="retailer-grid rental"><div class="retailer block" data-copy="block">BLOCKBLASTER VIDEO</div><div class="retailer tinsel" role="img" aria-label="Tinseltown Video"><img src="assets/ornaments/tinseltown.svg" alt="" aria-hidden="true"></div></div>
+        <p class="footnote" data-copy="retailFootnote">Check your local branch for stock, platform availability and rental terms. $39.99 ESRP.</p>
+      </div>
+      <button class="button cta store-trigger" type="button" data-copy="storeButton">Find your copy</button>
+      <a class="button secondary play-link" data-play href="#details">Play the interactive story on OoC</a>
+      <p class="footnote" data-copy="productNote">The wonderful world of Ever After Village is yours to explore, forever and after.</p>
+    </div>
+  </div>
+  <div class="faq">
+    <h3 data-copy="faqTitle">Frequently asked questions</h3>
+    <details><summary data-copy="faq1Q">How do I save my progress?</summary><p data-copy="faq1A">Your village is saved to your compatible console’s cartridge or memory card. You can return to your little life whenever you like.</p></details>
+    <details><summary data-copy="faq2Q">Can I choose who to spend time with?</summary><p data-copy="faq2A">Of course! Get to know our delightful residents, discover their favourite activities, and follow your heart.</p></details>
+    <details><summary data-copy="faq3Q">Can I leave the village?</summary><p data-copy="faq3A">Why would you want to? There's always something to look forward to tomorrow!</p></details>
+  </div>
+</section>
+
+<section class="well-section reveal" id="the-well">
+  <div class="well-copy"><span class="eyebrow" data-copy="wellEyebrow">An old village tradition</span><h2 data-copy="wellTitle">Make a little wish.</h2><p data-copy="wellText">They say the old well reflects whatever your heart truly wishes for.</p></div>
+  <button class="well-button" id="wellButton" aria-label="See the other side — unsettling imagery" type="button">
+    <div class="well-art"><img id="wellArt" src="assets/ornaments/WELL_HAPPY.webp" alt="Stone wishing well" loading="lazy"><span class="well-shine" aria-hidden="true"></span></div>
+    <span class="well-label" data-copy="wellLink">See the other side</span>
+  </button><p class="well-hint" data-copy="wellHint">A secret tucked away at the very end of town.</p>
+</section>
+</main>
+<footer class="footer"><div class="footer-brand"><img id="footerPip" src="assets/favicon.png" alt=""><span data-copy="footerLine">Ever After Village · Happily ever after!</span></div><p>Stuck in Ever After Village is an interactive fictional story by Spectre FM. This in-universe game storefront is fictional; prices, rating, release details, platforms, studio and retro screenshots are fictional worldbuilding. The retailer names and logos are fictional parodies. No purchases are made here.</p><a class="footer-play" data-play href="#details">Play on OoC</a></footer>
+<div id="transition" aria-hidden="true"><div><span id="transitionText">Just a little further…</span></div></div>
+<dialog id="residentDialog" class="resident-dialog"><button class="dialog-close" aria-label="Close resident profile" type="button">×</button><div id="residentDialogBody"></div></dialog>
+<dialog id="storeDialog" class="store-dialog"><button class="dialog-close" aria-label="Close store information" type="button">×</button><img src="assets/favicon.png" alt="" class="dialog-icon"><h2 data-copy="storeDialogTitle">Your new life is waiting!</h2><p data-copy="storeDialogText">Look for the boxed game at our fictional partner retailers, or rent it for a weekend. Ever After Village is an in-universe game; no purchase is necessary to play the actual interactive story on OoC.</p><a class="button play-link" data-play href="#details">Play on OoC</a></dialog>
+</body>
+</html>
